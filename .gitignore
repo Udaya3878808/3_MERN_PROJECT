@@ -1,0 +1,12 @@
+# Ignore Link_Tracker folder
+Link_Tracker/
+
+# Ignore env files everywhere
+*.env
+
+# Ignore node_modules everywhere
+node_modules/
+
+# Ignore build and dist folders
+build/
+dist/
